@@ -7503,6 +7503,339 @@
    "date": "2026-11-27",
    "time": "22:00:00",
    "url": "https://www.radius-chicago.com/"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Open Mic Comedy",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.reggieslive.com/show/open-mic-comedy-246/",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-11-28",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-11-28-2026/event/0700650CA723E66A",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T01:06:49.435Z",
+    "from": 74.05
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Vienna Boys' Choir",
+   "date": "2026-11-28",
+   "time": "13:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Hip Hop Nutcracker (Chicago)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-chicago-chicago-illinois-11-28-2026/event/070064E9A81B23DC",
+   "type": "arts"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Mrs. Doubtfire (Chicago)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/mrs-doubtfire-chicago-chicago-illinois-11-28-2026/event/070064EAB2E93187",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-11-28",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-11-28-2026/event/0700650CA718E663",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T01:07:50.159Z",
+    "from": 74.05
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Live Music w/ Ricky Liontones",
+   "date": "2026-11-28",
+   "time": "17:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Riviera Theatre",
+   "title": "Whitechapel",
+   "date": "2026-11-28",
+   "time": "17:45",
+   "url": "https://www.jamusa.com/events/detail/whitechapel-1479434",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Kurt Travis / Mella / Resilia",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6a832ac5b132fb0001ad1fa1",
+   "end": "23:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Gnarls Barkley: To Whom It Still Concerns Tour",
+   "date": "2026-11-28",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/gnarls-barkley-to-whom-it-still-chicago-illinois-11-28-2026/event/0400652F238BFB33",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-30T07:40:26.601Z"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "BoDeans",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.jamusa.com/events/detail/bodeans-1485567",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Bulls vs. Indiana Pacers",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bulls-vs-indiana-pacers-chicago-illinois-11-28-2026/event/0400650EE89F2C1B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-19T21:29:39.777Z",
+    "from": 62.35
+   }
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-11-28-2026/event/0700650CA71EE666",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "Standing On Christmas Live 2026 with Evrod Cassimy",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/standing-on-christmas-live-2026-thalia-hall-tickets/14298144",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:39.946Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Park West",
+   "title": "Countess Luann",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://www.jamusa.com/events/detail/countess-luann-1474772",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Hip Hop Nutcracker (Chicago)",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-chicago-chicago-illinois-11-28-2026/event/070064E9A81123D3",
+   "type": "arts"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Mrs. Doubtfire (Chicago)",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/mrs-doubtfire-chicago-chicago-illinois-11-28-2026/event/070064EAB2DF317A",
+   "type": "arts"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "How to Train Your Dragon 2 in concert w/ Chicago Symphony Orchestra",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://cso.org/"
+  },
+  {
+   "venue": "Metro",
+   "title": "Pegboy",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://metrochicago.com/event/pegboy/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Father of Peace",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/11-28-2026-father-of-peace/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Substance 101 playing New Order and Depeche Mode w/ DJ Khaos",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae10525d0057a0001ae6691",
+   "type": "concert"
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "Daily Bread - Vanishing Point Tour",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/daily-bread-vanishing-point-tour-chicago-illinois-11-28-2026/event/040064E9C1E0CF17",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:16:27.839Z",
+    "from": 52.9
+   }
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Dexter and The Moonrocks",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dexter-and-the-moonrocks-chicago-illinois-11-28-2026/event/040064C3D31ED447",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 166,
+    "checked": "2026-11-25T00:16:30.870Z",
+    "from": 37
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "Thankful for R&B Ladies Night",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/thankful-for-rb-ladies-night-reggies-rock-club-tickets/15038493?REFERRAL_ID=tmfeed",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:41.706Z",
+    "from": 45.03
+   }
+  },
+  {
+   "venue": "Lemon",
+   "title": "Akili NI Mali",
+   "date": "2026-11-28",
+   "time": "20:30",
+   "url": "https://dice.fm/event/6aeaa1f11652850001654c6f",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Tommy Bravos w/ Uma Bloo (EP Release), Liska",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ae23f6a30f508000194ea90",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "McLuhan",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://www.reggieslive.com/show/mcluhan-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "Rafa Barrios",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ae3a60160d2620001059c95",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "TWOFACED",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6a70e7a9dff85000015eeb93",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Hideaway",
+   "title": "Jerzy",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b03cd63ad89d000016dfad2",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "PRESSURE",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ae247811975e100016e187a",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "U+ME+RNB",
+   "date": "2026-11-28",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/umernb-chicago-illinois-11-28-2026/event/04006564009AE1A9",
+   "age21": true,
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-28T18:18:29.969Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:16:50.979Z",
+    "from": 27.55
+   }
   }
  ]
 }
