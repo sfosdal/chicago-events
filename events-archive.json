@@ -7836,6 +7836,203 @@
     "checked": "2026-11-25T00:16:50.979Z",
     "from": 27.55
    }
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "UIC Flames Men's Basketball v Canisius",
+   "date": "2026-11-29",
+   "time": "12:30:00",
+   "url": "https://www.ticketmaster.com/uic-flames-mens-basketball-v-canisius-chicago-illinois-11-29-2026/event/04006545B80D9F94",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:27:54.707Z",
+    "from": 10.15
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "Black Sunday Vendor Market",
+   "date": "2026-11-29",
+   "time": "13:00",
+   "url": "https://www.reggieslive.com/show/black-sunday-vendor-market/",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Blackhawks vs. Minnesota Wild",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/chicago-blackhawks-vs-minnesota-wild-chicago-illinois-11-29-2026/event/040064F09073788D",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NHLN",
+     "SN",
+     "TVAS",
+     "CHSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:28:14.857Z",
+    "from": 71.25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Hip Hop Nutcracker (Chicago)",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-chicago-chicago-illinois-11-29-2026/event/070064E9A82F23F5",
+   "type": "arts"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-11-29-2026/event/0700650CA72DE676",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:28:55.256Z",
+    "from": 74.05
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Mrs. Doubtfire (Chicago)",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/mrs-doubtfire-chicago-chicago-illinois-11-29-2026/event/070064EAB2F0318C",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "How to Train Your Dragon 2 in concert w/ Chicago Symphony Orchestra",
+   "date": "2026-11-29",
+   "time": "15:00:00",
+   "url": "https://cso.org/"
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Chicago Wolves V Texas Stars",
+   "date": "2026-11-29",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/chicago-wolves-v-texas-stars-rosemont-illinois-11-29-2026/event/040064EA9B058C80",
+   "type": "sports"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-11-29",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-11-29-2026/event/0700650CA728E66E",
+   "type": "arts"
+  },
+  {
+   "venue": "Bottom Lounge",
+   "title": "Your Arms Are My Cocoon",
+   "date": "2026-11-29",
+   "time": "17:30",
+   "url": "https://bottomlounge.com/shows/your-arms-are-my-cocoon-november-29-2026-795953/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "xSoakedintormentx / Yabai / xCommandx / See God / Contra Mi",
+   "date": "2026-11-29",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6afb74c0941c060001bd0837",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Yaelokre",
+   "date": "2026-11-29",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/yaelokre-chicago-illinois-11-29-2026/event/040064CFA0645C6F",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:30:15.719Z",
+    "from": 56.05
+   }
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Ellie Rui 瑞: A Tribute to Jabali",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6abebdd651809f0001035680",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Metro",
+   "title": "Tiny Habits",
+   "date": "2026-11-29",
+   "time": "19:30",
+   "url": "https://metrochicago.com/event/tiny-habits/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "The Velvet Experience: An homage to Luther Vandross",
+   "date": "2026-11-29",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6aac41ab665b8a0001855b59",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Park West",
+   "title": "bleood – Kill Your Idols Tour",
+   "date": "2026-11-29",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/bleood-kill-your-idols-tour-1575405",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Cherry Decay // The Bits // Unfurnished // Idiots with Rhythm",
+   "date": "2026-11-29",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae162e9845f100001e69c8b",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "MadameStarlet",
+   "date": "2026-11-29",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/madamestarlet/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "Angine de Poitrine with zouz",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/angine-de-poitrine-with-zouz-chicago-illinois-11-29-2026/event/040064D2F2BDE720",
+   "age21": true,
+   "type": "concert"
   }
  ]
 }
