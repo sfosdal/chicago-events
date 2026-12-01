@@ -8033,6 +8033,54 @@
    "url": "https://www.ticketmaster.com/angine-de-poitrine-with-zouz-chicago-illinois-11-29-2026/event/040064D2F2BDE720",
    "age21": true,
    "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Distant / Heavy//Hitter / Torn Open / Katywentmissing / Squelching / Orbital Gate",
+   "date": "2026-11-30",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6a7a0a9b2665d200016181db",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Zack’s Open Mic",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/zacks-open-mic-41/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Monday Night Bingo!",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/monday-night-bingo-37/",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Brent Faiyaz Live: I Spent The Night With Brent Faiyaz",
+   "date": "2026-11-30",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/brent-faiyaz-live-i-spent-the-chicago-illinois-11-30-2026/event/04006532C9853AC1",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-30T01:01:30.455Z",
+    "from": 189.1
+   }
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "Angine de Poitrine with zouz",
+   "date": "2026-11-30",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/angine-de-poitrine-with-zouz-chicago-illinois-11-30-2026/event/040064D2F23BE643",
+   "age21": true,
+   "type": "concert"
   }
  ]
 }
