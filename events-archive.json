@@ -8081,6 +8081,136 @@
    "url": "https://www.ticketmaster.com/angine-de-poitrine-with-zouz-chicago-illinois-11-30-2026/event/040064D2F23BE643",
    "age21": true,
    "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Suicide Silence: Reminders Of Hell Tour",
+   "date": "2026-12-01",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/suicide-silence-reminders-of-hell-tour-chicago-illinois-12-01-2026/event/040064E7C1E4B0F4",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:36:25.101Z",
+    "from": 42.25
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "School Of Rock Chicago + School Of Rock Lemont",
+   "date": "2026-12-01",
+   "time": "18:30",
+   "url": "https://www.reggieslive.com/show/school-of-rock-chicago-school-of-rock-lemont/",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Kim Petras (All Ages to Enter, 21 & Over to Drink)",
+   "date": "2026-12-01",
+   "time": "18:30:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "South Loop Stand Up",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/south-loop-stand-up-46/",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Bulls vs. New York Knicks",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bulls-vs-new-york-knicks-chicago-illinois-12-01-2026/event/0400650EE8A42C25",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBC"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:36:45.186Z",
+    "from": 46.99
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wintrust Arena",
+   "title": "DePaul Blue Demons Mens Basketball vs. North Alabama Lions Mens Basketball",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.wintrustarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-01-2026/event/0700650CA732E67A",
+   "type": "arts",
+   "tickets": {
+    "box": 1005,
+    "resale": 23,
+    "checked": "2026-12-02T00:31:30.545Z",
+    "from": 39
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Metro",
+   "title": "Lucy Bedroque",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "url": "https://metrochicago.com/event/lucy-bedroque-2/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Jim James (Solo Acoustic) - Wowed Out Tour",
+   "date": "2026-12-01",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/jim-james-solo-acoustic-wowed-out-tour-1533857",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Cyrus Chrome // Josh Elliott // Hazelboy // Mai6fab",
+   "date": "2026-12-01",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ad8254a876a060001f02773",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "HOOTENANNY",
+   "date": "2026-12-01",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b065258ba3f0c0001bb22db",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Tipsy Tuesday w/ Mr. Blotto",
+   "date": "2026-12-01",
+   "time": "20:30",
+   "url": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-213/",
+   "type": "concert"
   }
  ]
 }
