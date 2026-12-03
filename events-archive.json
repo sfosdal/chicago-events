@@ -8211,6 +8211,163 @@
    "time": "20:30",
    "url": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-213/",
    "type": "concert"
+  },
+  {
+   "venue": "SeatGeek Stadium",
+   "title": "2026 MLS Playoffs Round 1 Game 3: Chicago Fire FC v Charlotte FC",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://www.ticketmaster.com/2026-mls-playoffs-round-1-game-bridgeview-illinois-12-02-2026/event/04006566FDA0F218",
+   "type": "sports",
+   "status": "cancelled",
+   "statusSince": "2026-11-29T18:19:11.414Z",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:41:18.866Z",
+    "from": 42.35
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Ravinia",
+   "title": "Chanukah: Songs of Light",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://www.ravinia.org/events/detail/chanukah-noah-aronson-26-12-02",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-02",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-02-2026/event/0700650CA73CE67F",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T00:34:05.552Z",
+    "from": 89.14
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "The Winter's Tale",
+   "date": "2026-12-02",
+   "time": "13:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Christmas Barf Karaoke with Sami Scot",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6afe82b1017c8d00017d948a",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "UIC Flames Men's Basketball v Valparaiso",
+   "date": "2026-12-02",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/uic-flames-mens-basketball-v-valparaiso-chicago-illinois-12-02-2026/event/04006545B8139FA3",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T00:34:25.784Z",
+    "from": 10.15
+   }
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-02-2026/event/0700650CA737E67D",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:42:19.238Z",
+    "from": 54.86
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "The Winter's Tale",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Metro",
+   "title": "Lucy Bedroque",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://metrochicago.com/event/lucy-bedroque/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "ACM Presents Score & Screen: Aelita Queen of Mars",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6ada84c919085300015c5856",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Pokey LaFarge",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-02-2026-pokey-lafarge/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Troll Cat // Dyslexicon // Super Rad // Bum Rush",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae2c0a58294f20001531726",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Mayn Groove",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/mayn-groove/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Pat McCurdy",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/pat-mccurdy-15/",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "Shintaro Sakamoto with Rudy De Anda",
+   "date": "2026-12-02",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/shintaro-sakamoto-with-rudy-de-thalia-hall-tickets/14202334",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-01T23:54:13.800Z",
+    "from": 39.96
+   }
   }
  ]
 }
