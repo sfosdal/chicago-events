@@ -8368,6 +8368,190 @@
     "checked": "2026-12-01T23:54:13.800Z",
     "from": 39.96
    }
+  },
+  {
+   "venue": "Ravinia",
+   "title": "Christmas with Cantus",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.ravinia.org/events/detail/christmas-cantus-26-12-03",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Jade Maze's Holiday Golden Hour w/ Chris Mahieu",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6ac9543b27ad220001a4fe64",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Iron Chic / Time Thieves / Royal Dog - War on X-mas Pre-Show!",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6afcdcb52134100001b268fe",
+   "end": "22:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Demetri Martin: Standup Comedy For Christmas",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.jamusa.com/events/detail/demetri-martin-standup-comedy-for-christmas-1602549",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Gay Guy Music Video Night: The Real Housewives Edition",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aea911c53eca8000130769e",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "(L)istening (P)arty",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ae2415bbe58e90001cc6293",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Bulls vs. Cleveland Cavaliers",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bulls-vs-cleveland-cavaliers-chicago-illinois-12-03-2026/event/0400650EE8A92C37",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBA TV"
+    ]
+   }
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-03-2026/event/0700650CA741E685",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "The Winter's Tale",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Lady Radiator, Helen 55, Upon Your Dead Body",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/lady-radiator-helen-55-upon-reggies-rock-club-tickets/14368074?REFERRAL_ID=tmfeed",
+   "type": "concert"
+  },
+  {
+   "venue": "Park West",
+   "title": "Home by 3",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://www.jamusa.com/events/detail/home-by-3-1541336",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Damian McGinty: This Christmas Time 10th Anniversary Tour",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6a73a7be65099c000184b944",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Muti, Welter & Dvor??k 8",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Metro",
+   "title": "Mareux",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://metrochicago.com/event/mareux/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Aaron Shapiro: Hats & Caps Vinyl Release Show",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae0d2105f25d40001a90134",
+   "end": "21:15",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Ghosts In Transit // Jackass Magnets // Goldheart Mountaintop",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae0073a8be4730001b01008",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Drasii's 'The Seeker' EP Release w/ Sidaka & PXM",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae2542500259b000100ee1c",
+   "end": "22:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "La Croix Mystique",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/la-croix-mystique/",
+   "type": "concert"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "10 Years of 6LACK Tour",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/10-years-of-6lack-tour-chicago-illinois-12-03-2026/event/040064B54A087CA9",
+   "age21": true,
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-11T23:32:39.018Z"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Zeds Dead",
+   "date": "2026-12-03",
+   "time": "20:20:00",
+   "url": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-03-2026/event/04006548C772E3E0",
+   "type": "concert"
+  },
+  {
+   "venue": "Hideaway",
+   "title": "Empty Promises",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b10987a635ae70001ec6f43",
+   "type": "concert"
   }
  ]
 }
