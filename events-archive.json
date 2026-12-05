@@ -8552,6 +8552,255 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6b10987a635ae70001ec6f43",
    "type": "concert"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Zeds Dead 2Day Ticket",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/zeds-dead-2day-ticket-chicago-illinois-12-04-2026/event/0400654143E6C31D",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Ravinia",
+   "title": "Wonderful: A Soulful Celebration",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ravinia.org/events/detail/wonderful-adrian-dunn-singers-26-12-04",
+   "type": "concert"
+  },
+  {
+   "venue": "Judson & Moore Distillery",
+   "title": "Old Fashioned Friday with Rami Gabriel",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6ac3e7375168fb0001f54176",
+   "end": "19:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "Chicago Elite Classic",
+   "date": "2026-12-04",
+   "time": "16:30:00",
+   "url": "https://www.ticketmaster.com/chicago-elite-classic-chicago-illinois-12-04-2026/event/0400656C9F2767B8",
+   "type": "sports"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Lady Radiator / Helen 55 / Upon Your Dead Body",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6abc878b3eefaa0001fb283a",
+   "end": "23:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Illinois v. UCONN",
+   "date": "2026-12-04",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/illinois-v-uconn-chicago-illinois-12-04-2026/event/040064D3EF1DEE01",
+   "type": "sports"
+  },
+  {
+   "venue": "Bottom Lounge",
+   "title": "FEM&M X Astrid - Emo Girls Vs Rave Girls",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "url": "https://bottomlounge.com/shows/fem-m-x-astrid-emo-girls-vs-rave-girls-december-04-2026-795119/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Desi Banks: Your Favorite Cousin",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://www.jamusa.com/events/detail/desi-banks-your-favorite-cousin-1258430",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-04-2026/event/0700650CA747E687",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "The Winter's Tale",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Riviera Theatre",
+   "title": "DragonForce: Inhuman Rampage 20th Anniversary",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://www.jamusa.com/events/detail/dragonforce-inhuman-rampage-20th-anniversary-1457704",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Centennial V: Origin of Animal – Celebrating the Music of Miles Davis, John Coltrane, and George Martin",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6acd02d3acb2f700013e04ba",
+   "end": "21:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Muti, Welter & Dvor??k 8",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Metro",
+   "title": "The Lawrence Arms 12th Annual War on Xmas",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://metrochicago.com/event/the-lawrence-arms-12th-annual-war-on-xmas/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "Park West",
+   "title": "Dan Ponce: Chicago Christmas",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/dan-ponce-chicago-christmas-1587779",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Shop",
+   "title": "Sasha Alex Sloan: And The Crowd Goes Mild Tour, with Macy Todd",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6abfbbaa5f2e7b0001936304",
+   "end": "22:30",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Greystone // Koinflip // The Tax on Doors & Windows",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a9f741c571b25000112cfdf",
+   "type": "concert"
+  },
+  {
+   "venue": "The Chicago Theatre",
+   "title": "Wilco - Winterlude 2026",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wilco-winterlude-2026-chicago-illinois-12-04-2026/event/0700652A9CF947F5",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "King Buffalo with Doom Gong",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/king-buffalo-with-doom-gong-thalia-hall-tickets/14921383",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Darkest Hour, Judiciary, Luca, Death Pose",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/darkest-hour-judiciary-luca-death-reggies-rock-club-tickets/14338344?REFERRAL_ID=tmfeed",
+   "type": "concert"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Zeds Dead",
+   "date": "2026-12-04",
+   "time": "20:20:00",
+   "url": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-04-2026/event/04006519EDFF715B",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "KVL",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "url": "https://dice.fm/event/6b064e4661b2df00012e1fc2",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Concord Music Hall",
+   "title": "MC4D",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://concordmusichall.com/calendar/mc4d/",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Mykele Deville w/ Daryn Alexus, Malci",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af2034773ba8b0001861f78",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Slacker 85: Seth Troxler, Hiroko Yamamura, TB-203",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b13195cf5452400014451b9",
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Desi Banks: Your Favorite Cousin",
+   "date": "2026-12-04",
+   "time": "21:30",
+   "url": "https://www.jamusa.com/events/detail/desi-banks-your-favorite-cousin-1259517",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "Easttown",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6afb999ce6663a00015dd426",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "OMAKS",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af4ede9a2483d0001688eae",
+   "type": "concert"
+  },
+  {
+   "venue": "Hideaway",
+   "title": "Kelland",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aed1beb9180b800015e7d60",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Sullivan King",
+   "date": "2026-12-04",
+   "time": "22:00:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
   }
  ]
 }
