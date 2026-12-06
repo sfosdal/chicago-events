@@ -8801,6 +8801,368 @@
    "time": "22:00:00",
    "url": "https://www.radius-chicago.com/",
    "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Sister Hazel 2 Day Ticket: Show =17+ & Brunch = All Ages",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.ticketmaster.com/sister-hazel-2-day-ticket-show-chicago-illinois-12-05-2026/event/04006507DD1E82D3",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Open Mic Comedy",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.reggieslive.com/show/open-mic-comedy-247/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ravinia",
+   "title": "A Merry Christmas with Brass",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.ravinia.org/events/detail/christmas-dallas-brass-26-12-05",
+   "type": "concert"
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "Chicago Elite Classic",
+   "date": "2026-12-05",
+   "time": "10:30:00",
+   "url": "https://www.ticketmaster.com/chicago-elite-classic-chicago-illinois-12-05-2026/event/0400656C9F036780",
+   "type": "sports",
+   "tickets": {
+    "box": 710,
+    "resale": 0,
+    "checked": "2026-12-02T01:11:14.451Z",
+    "from": 27
+   }
+  },
+  {
+   "venue": "Chop Shop",
+   "title": "FAB Drag Brunch hosted by Rachel Slurrz",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://dice.fm/event/6aee0733fba412000164e541",
+   "end": "16:00",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-05-2026/event/0700650CA757E690",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:11:34.556Z",
+    "from": 74.05
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "The Winter's Tale",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wintrust Arena",
+   "title": "DePaul Blue Demons Mens Basketball vs. SMU Mustangs Mens Basketball",
+   "date": "2026-12-05",
+   "time": "16:30:00",
+   "url": "https://www.wintrustarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Concord Music Hall",
+   "title": "SUPERWRESTLERS:",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://concordmusichall.com/calendar/superwrestlersfestive-spectacle/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "I Am The Avalanche / Matt Embree (RX Bandits) / Bad Luck.",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "url": "https://dice.fm/event/6aa07a66144e060001743488",
+   "end": "23:30",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-05-2026/event/0700650CA751E68C",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:11:54.766Z",
+    "from": 67.2
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Sister Hazel",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sister-hazel-chicago-illinois-12-05-2026/event/04006507D40A65E3",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:12:14.966Z",
+    "from": 37.25
+   }
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Chicago Wolves V Cleveland Monsters",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-wolves-v-cleveland-monsters-rosemont-illinois-12-05-2026/event/040064EA9B0A8C90",
+   "type": "sports"
+  },
+  {
+   "venue": "Ramova Theatre",
+   "title": "Bryce Alakai",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://ramovachicago.com/calendar",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "My Little Realities",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6ab574da00e48600010594a7",
+   "end": "20:40",
+   "type": "concert"
+  },
+  {
+   "venue": "Judson & Moore Distillery",
+   "title": "Growing Boys EP Release",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6aef3cd895b9ba000153f2c6",
+   "end": "23:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Muti, Welter & Dvor??k 8",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Metro",
+   "title": "The Lawrence Arms 12th Annual War on Xmas",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://metrochicago.com/event/the-lawrence-arms-12th-annual-war-on-xmas-2/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Rhye",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/rhye-1475775",
+   "type": "concert"
+  },
+  {
+   "venue": "Park West",
+   "title": "Spafford",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/spafford-1544030",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Animal Panic",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-05-2026-animal-panic/",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Noche Buena Alternativa",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aed14731f4ae3000167aa7a",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Slap Bunt // Silk Parlor // Karma Fête",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aa89a9efcb1030001597f46",
+   "type": "concert"
+  },
+  {
+   "venue": "The Chicago Theatre",
+   "title": "Wilco - Winterlude 2026",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wilco-winterlude-2026-chicago-illinois-12-05-2026/event/0700652A9CFF4803",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:12:55.220Z",
+    "from": 129.17
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Bottom Lounge",
+   "title": "Mondo Cozmo, Flake Michigan",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/mondo-cozmo-flake-michigan-bottom-lounge-tickets/14302424",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:07:42.649Z",
+    "from": 32.39
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "The Pancakes and Booze Art Show",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-pancakes-and-booze-art-reggies-rock-club-tickets/14391204?REFERRAL_ID=tmfeed",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:45:09.390Z",
+    "from": 20.87
+   }
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Zeds Dead",
+   "date": "2026-12-05",
+   "time": "20:20:00",
+   "url": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-05-2026/event/04006519F0557B37",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 63,
+    "checked": "2026-12-02T01:12:57.739Z",
+    "from": 119
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "Lace For Leisure",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://www.reggieslive.com/show/lace-for-leisure/",
+   "type": "concert"
+  },
+  {
+   "venue": "Live Wire Lounge",
+   "title": "Wavepeak /Broken Nails /Anarcotech /DjVeganinblack",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://dice.fm/event/6aebd5705f27440001896e4d",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Daisychain w/ Machīn, Asi Asi",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6aad6909a74268000170d076",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Pandora's Box Presents: Tartarus",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b00bb7dcfcd4000014c2bd1",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "The Squeeze",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b064e9561b2df0001d3532c",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "*CANCELLED* House Calls 'In the Round' with Enzo Siragusa, Skino & Paradis, and Twelve Gage",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/cancelled-house-calls-in-the-thalia-hall-tickets/14394154",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-04T23:03:57.892Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T00:17:45.387Z",
+    "from": 20.03
+   }
+  },
+  {
+   "venue": "Spybar",
+   "title": "longstoryshort East Side Envy Tour",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ac938aa86507f0001db5407",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "GiGi FM",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af49345058db90001312295",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Eric Prydz - Ages 18+",
+   "date": "2026-12-05",
+   "time": "22:00:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
   }
  ]
 }
