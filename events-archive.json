@@ -9163,6 +9163,338 @@
    "time": "22:00:00",
    "url": "https://www.radius-chicago.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Ravinia",
+   "title": "Jingle Bell JAM!",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.ravinia.org/events/detail/jingle-bell-jam-26-12-06",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Chicago Bears Tailgate Party",
+   "date": "2026-12-06",
+   "time": "07:00",
+   "url": "https://www.reggieslive.com/show/chicago-bears-tailgate-party-36/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Sister Hazel BRUNCH",
+   "date": "2026-12-06",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/sister-hazel-brunch-chicago-illinois-12-06-2026/event/04006507D9E3784B",
+   "type": "concert"
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "Holiday Gift Market at the Salt Shed",
+   "date": "2026-12-06",
+   "time": "11:00:00",
+   "url": "https://www.ticketweb.com/event/holiday-gift-market-at-the-the-salt-shed-indoors-shed-tickets/14410874",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:07:50.738Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Soldier Field",
+   "title": "Chicago Bears vs. Jacksonville Jaguars",
+   "date": "2026-12-06",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bears-vs-jacksonville-jaguars-chicago-illinois-12-06-2026/event/04006453E244B784",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:27:37.445Z",
+    "from": 314.73
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Homeflour Market",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "url": "https://dice.fm/event/6ae94a458184de0001ee127f",
+   "end": "18:00",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-06-2026/event/0700650CA762E696",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T23:05:21.874Z",
+    "from": 109.71
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Audire Music at Epiphany Center for the Arts",
+   "date": "2026-12-06",
+   "time": "13:30",
+   "url": "https://dice.fm/event/6b03715dad89d00001baf60c",
+   "end": "15:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Covers For Cover",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "url": "https://lh-st.com/shows/12-06-2026-covers-for-cover/",
+   "type": "concert"
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "UIC Flames Men's Basketball v Calumet College of St. Joseph",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/uic-flames-mens-basketball-v-calumet-chicago-illinois-12-06-2026/event/04006545B81D9FB5",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:05:41.990Z",
+    "from": 10.15
+   }
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Rosemont Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-rosemont-illinois-12-06-2026/event/040064779489452C",
+   "type": "arts"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Lukas Sternath",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Chicago Wolves V Cleveland Monsters",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/chicago-wolves-v-cleveland-monsters-rosemont-illinois-12-06-2026/event/040064EA9B0F8CA1",
+   "type": "sports"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Raviv",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "url": "https://www.reggieslive.com/show/raviv-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Judson & Moore Distillery",
+   "title": "Bluegrass Breakdown",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6aea39722c05400001b991ec",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Michael Blaustein",
+   "date": "2026-12-06",
+   "time": "17:00:00",
+   "url": "http://www.victheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Riviera Theatre",
+   "title": "Story of the Year & Silverstein: Camp Screamo Tour",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://www.jamusa.com/events/detail/story-of-the-year-silverstein-camp-screamo-tour-1542701",
+   "type": "concert"
+  },
+  {
+   "venue": "Concord Music Hall",
+   "title": "Club 1BD ft. Durand Bernarr",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://concordmusichall.com/calendar/durand-bernarrperforming-as-dj-tbd-aka-bra-coley/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Terry Sullivan Trio - Jazz vocalist Terry Sullivan with pianist Tom Muellner and bassist Scott Mason",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6ab6e130bd34fd00016a229c",
+   "end": "19:15",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Outcast Jazz Band's Big Band Dance Party",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://dice.fm/event/68fc0212aa49df00018ed77f",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Blackhawks vs. Edmonton Oilers",
+   "date": "2026-12-06",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/chicago-blackhawks-vs-edmonton-oilers-chicago-illinois-12-06-2026/event/040064F0907878A8",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN",
+     "CHSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T23:06:42.412Z",
+    "from": 56.25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "Haggus, Bifid Corpse, Ampolla, Corrupture, Cold Scope",
+   "date": "2026-12-06",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/haggus-bifid-corpse-ampolla-corrupture-reggies-rock-club-tickets/14441574?REFERRAL_ID=tmfeed",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:08:29.050Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Rosemont Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-06",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-rosemont-illinois-12-06-2026/event/0400647799A94CEF",
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Smith & Myers",
+   "date": "2026-12-06",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/smith-myers-chicago-illinois-12-06-2026/event/0400652A9AC17E18",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:07:22.704Z",
+    "from": 89.44
+   }
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Parvati and Cirie",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.jamusa.com/events/detail/parvati-and-cirie-1656518",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Whores / Salvation / Daundry",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6abc6f9f5c0c8900014d2c89",
+   "end": "23:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Welcome to the Show with Derek Bish",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6afe050849834200013829c3",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Park West",
+   "title": "Who's Bad: The Ultimate Michael Jackson Experience",
+   "date": "2026-12-06",
+   "time": "19:30",
+   "url": "https://www.jamusa.com/events/detail/whos-bad-the-ultimate-michael-jackson-experience-1534956",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "La Mar de Bien - A Flamenco Jazz Collective",
+   "date": "2026-12-06",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6a987ed2a9faaf000107e1a6",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Red-Mage // Shitwolf // Abstentions // SB",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6adffa3928261c0001a3e1c2",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "Jamila Woods: 10 Years of HEAVN featuring support from Ayanna Woods and a Sound Bath led by Shawnee Dez hosted by Raych Jackson",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/jamila-woods-10-years-of-thalia-hall-tickets/15014273",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:08:31.096Z",
+    "from": 51.08
+   }
   }
  ]
 }
