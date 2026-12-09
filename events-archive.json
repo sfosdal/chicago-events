@@ -9581,6 +9581,165 @@
    "url": "https://dice.fm/event/6afc873a8049930001931600",
    "end": "23:00",
    "type": "concert"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Q101 Twisted 3-Night Super Ticket",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://www.ticketmaster.com/q101-twisted-3night-super-ticket-chicago-illinois-12-08-2026/event/04006549AE5C7E12",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Senses Fail Presents Still Searching",
+   "date": "2026-12-08",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/senses-fail-presents-still-searching-chicago-illinois-12-08-2026/event/040064CAE32020BB",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:40:23.048Z",
+    "from": 49.5
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "South Loop Stand Up",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/south-loop-stand-up-47/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Merry Measures",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aecff497e987b000126ea18",
+   "end": "23:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-08-2026/event/0700650CA768E69D",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-27T23:04:45.849Z",
+    "from": 53.48
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Q101 Twisted With Slightly Stoopid & Dirty Heads",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/q101-twisted-with-slightly-stoopid-dirty-chicago-illinois-12-08-2026/event/04006549B33D8478",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1179,
+    "resale": 0,
+    "checked": "2026-12-07T23:48:52.536Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "A Chanticleer Christmas",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "*Sold Out* Wilco",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/sold-out-wilco-thalia-hall-tickets/14368524",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T00:56:44.274Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "daine",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-08-2026-daine/",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Free Tuesday: Rad Payoff + Ditch Witch [presented by Still Austin Whiskey Co.]",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ad0f9be3621320001bd8e68",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "Jazz Jam Session",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b0784684583b900015fe3dc",
+   "end": "23:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Wintrust Arena",
+   "title": "DePaul Blue Demons Mens Basketball vs. Maine Black Bears Mens Basketball",
+   "date": "2026-12-08",
+   "time": "20:00:00",
+   "url": "https://www.wintrustarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "The Chicago Theatre",
+   "title": "An Evening with Lord Huron",
+   "date": "2026-12-08",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-08-2026/event/070064FDA19F3131",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T23:49:12.696Z",
+    "from": 99.45
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "Tipsy Tuesday w/ Mr. Blotto",
+   "date": "2026-12-08",
+   "time": "20:30",
+   "url": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-214/",
+   "type": "concert"
   }
  ]
 }
