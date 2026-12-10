@@ -9740,6 +9740,179 @@
    "time": "20:30",
    "url": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-214/",
    "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-09",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-09-2026/event/0700650CA773E6A4",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T23:52:15.095Z",
+    "from": 53.48
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-09",
+   "time": "13:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Golden Hour Featuring Kare",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6adbb1cce6d03200016a77c6",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Thor Bremer's Chakras",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6a98ab04ec5e5e000165a445",
+   "end": "20:30",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-09-2026/event/0700650CA76DE69F",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:44:32.298Z",
+    "from": 62.01
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-09-2026/event/070064EDC1973592",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:44:52.394Z",
+    "from": 73.94
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Q101 Twisted with Interpol & Modest Mouse",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/q101-twisted-with-interpol-modest-mouse-chicago-illinois-12-09-2026/event/04006549B43785A2",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 320,
+    "resale": 53,
+    "checked": "2026-12-09T02:44:54.774Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Chicago Wolves V Manitoba Moose",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-wolves-v-manitoba-moose-rosemont-illinois-12-09-2026/event/040064EA9B148CB7",
+   "type": "sports"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Organic Music Quartet",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6aa7363124dabd00015682e2",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Miniature Tigers",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-09-2026-miniature-tigers/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Shoreline Frenzy",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/shoreline-frenzy/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Dakarai Barclay Quintet",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aee49786d33060001183bb0",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Brain Sex // Cumshot Wound // Back and to the Left // The Bowling Shirts",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af143aa95b9ba000181baed",
+   "type": "concert"
+  },
+  {
+   "venue": "The Chicago Theatre",
+   "title": "An Evening with Lord Huron",
+   "date": "2026-12-09",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-09-2026/event/070064FDA199312B",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:45:34.832Z",
+    "from": 111.86
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "Jalen Ngonda: Doctrine of Love Tour with Brooke Combe",
+   "date": "2026-12-09",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/jalen-ngonda-doctrine-of-love-thalia-hall-tickets/14967733",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-08T20:46:15.924Z",
+    "from": 39.96
+   }
   }
  ]
 }
