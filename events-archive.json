@@ -9913,6 +9913,220 @@
     "checked": "2026-12-08T20:46:15.924Z",
     "from": 39.96
    }
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-10",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-10-2026/event/070064EDC1A335AE",
+   "type": "arts"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Laura Jane Grace / Direct Hit!",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6adf88b774755e0001ef46e7",
+   "end": "22:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Riviera Theatre",
+   "title": "Imminence - Axis Mundi Tour: North America 2026",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "url": "https://www.jamusa.com/events/detail/imminence-1490170",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Chicago Comedy Club",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "url": "https://www.ticketmaster.com/chicago-comedy-club-chicago-illinois-12-10-2026/event/04006519D39A13BB",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:34:46.958Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Kip Moore - Reason to Believe Acoustic Tour",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.jamusa.com/events/detail/kip-moore-reason-to-believe-acoustic-tour-1605535",
+   "type": "concert"
+  },
+  {
+   "venue": "Park West",
+   "title": "Best In Grass Awards IL 2026",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.jamusa.com/events/detail/best-in-grass-awards-il-2026-1666197",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Windy City .Wavs 2026 Producer Showcase",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6af220aa38f2800001f20500",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-10-2026/event/0700650CA778E6A7",
+   "type": "arts"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-10-2026/event/070064EDC19D3598",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:35:27.140Z",
+    "from": 60.82
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "The Winter's Tale",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Q101 Twisted with Weezer",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/q101-twisted-with-weezer-chicago-illinois-12-10-2026/event/04006549B5508706",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 167,
+    "resale": 145,
+    "checked": "2026-12-10T00:35:29.560Z",
+    "from": 61.5
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "Black Cat Heart Attack",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://www.reggieslive.com/show/black-cat-heart-attack/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "Third Wave",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6b0787c15024f300012133c8",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Postcard from Vienna: Muti & Bronfman",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Kip Moore w/ Alyssa Flaherty",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.ogdentheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Velvet & Vice",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/velvet-vice/",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Guitar for Guaraldi: A Charlie Brown Christmas",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af5fa4a1bcff30001130620",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Christy Bennett & Casey Nielsen Holiday Show",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aeb948ed01f2300013563d4",
+   "end": "21:15",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Salon Diplomcacy // Downstairs // Indoorsmen // With You In The Garden",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aefc2afc96204000179da9b",
+   "type": "concert"
+  },
+  {
+   "venue": "The Chicago Theatre",
+   "title": "Brett Eldredge: Glow 10 Year Anniversary Tour",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/brett-eldredge-glow-10-year-anniversary-chicago-illinois-12-10-2026/event/070064F4A3A92701",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:35:49.747Z",
+    "from": 135.91
+   }
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "*Sold Out* Thee Sinseers: Love Stories Tour with Taylor Williams",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/sold-out-thee-sinseers-love-thalia-hall-tickets/15009653",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:08:49.854Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Ramova Theatre",
+   "title": "Syd: Beard Tour",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.tixr.com/groups/ramovatheatre/events/syd-beard-tour-192757",
+   "type": "concert"
   }
  ]
 }
