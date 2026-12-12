@@ -10127,6 +10127,313 @@
    "time": "20:00:00",
    "url": "https://www.tixr.com/groups/ramovatheatre/events/syd-beard-tour-192757",
    "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Postcard from Vienna: Muti & Bronfman",
+   "date": "2026-12-11",
+   "time": "13:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Judson & Moore Distillery",
+   "title": "Old Fashioned Friday: Richard P. Bennett",
+   "date": "2026-12-11",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6aeba2756e9067000164d7b3",
+   "end": "19:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Golden Hour featuring DJ Mwelwa",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6ad1252ca9c19c0001845aa3",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Casa Cafe Benefit Show: Bitter Thoughts / Sin Surfir / Owe You Pain / Peace of Mind / Invasive / Sentenced 2 Life",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6ad8d93bc6d9720001631cf9",
+   "end": "22:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Pretoria / Street Dove / Slane Stuart",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6ae1034c0de9ee0001a9cbe4",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Bottom Lounge",
+   "title": "Honey Revenge x Dead Poet Society",
+   "date": "2026-12-11",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/honey-revenge-x-dead-poet-bottom-lounge-tickets/14335174",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:14.126Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Riviera Theatre",
+   "title": "Kathy Griffin: New Face, New Tour",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.jamusa.com/events/detail/kathy-griffin-new-face-new-tour-1378500",
+   "type": "concert"
+  },
+  {
+   "venue": "Park West",
+   "title": "Nacho Redondo: Terapia de Grupo",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.jamusa.com/events/detail/nacho-redondo-1513217",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Henhouse Prowlers",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://lh-st.com/shows/12-11-2026-henhouse-prowlers/",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Color Club Comedy",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ab5e13b3b50f60001fae0f0",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-11-2026/event/0700650CA77EE6AA",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:32:33.790Z",
+    "from": 102.85
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-11-2026/event/070064EDC1A835B1",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "The Winter's Tale",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Nicky Mendelsohn Has Friends: Holiday Barnburner",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6af20628605b5a0001ebcd45",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Elf in Concert w/ Chicago Symphony Orchestra",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Metro",
+   "title": "Montell Fish – The Nest Tour",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://metrochicago.com/event/montell-fish-the-nest-tour/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Perritos Only Presents: That's Not Me Comedy Tour",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/perritos-only-presents-thats-not-me-comedy-tour-1332842",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Riff City at Color Club",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aa5f1d6e4d71600011d47b9",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Dark Manor Records Showcase: Embittered // Abjectum (STL) // Swinging Mace // Nequient",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae7e7254367af000166288f",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Funkeria: A Brazilian Funk Jazz Show",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ada77813202e900014bd0e3",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Chicago Theatre",
+   "title": "Brett Eldredge: Glow 10 Year Anniversary Tour",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/brett-eldredge-glow-10-year-anniversary-chicago-illinois-12-11-2026/event/070064F4A3AF2712",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:33:13.968Z",
+    "from": 175.4
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "Hollyy - 6th Annual Hollyy-Days Celebration with Nico Segal",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/hollyy-6th-annual-thalia-hall-tickets/14300714",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:08.049Z",
+    "from": 27.29
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "The Band Feel: What of Now Tour",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-band-feel-what-of-reggies-rock-club-tickets/15035213?REFERRAL_ID=tmfeed",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:15.969Z",
+    "from": 27.29
+   }
+  },
+  {
+   "venue": "Lemon",
+   "title": "Lasse Corson // Henry Scamurra // Pathways",
+   "date": "2026-12-11",
+   "time": "20:30",
+   "url": "https://dice.fm/event/6b0a5fb6ab27080001682dbe",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "868",
+   "title": "House Calls w/ Arapu",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ac54ec89041160001dc3efa",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Shop",
+   "title": "Honeycomb x Jason Leech + Able Grey + SJOD",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6abbe76e4a21e20001dee378",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Eliza McLamb w/ Lily Konigsberg",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6aa8357159d5d90001f5450b",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "A Night of Holiday Jazz",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af674ea153c1d000100df1f",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Elrow (18 and Over with Valid Government ID)",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Concord Music Hall",
+   "title": "Richard Finger",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://concordmusichall.com/calendar/richard-finger/",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "Derrick Does Disco",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af2080838f2800001ad3e6f",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "Denham Audio",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aa440294e8164000144372f",
+   "type": "concert"
+  },
+  {
+   "venue": "Ramova Theatre",
+   "title": "BOLO",
+   "date": "2026-12-11",
+   "time": "22:00:00",
+   "url": "https://ramovachicago.com/calendar",
+   "type": "concert"
   }
  ]
 }
