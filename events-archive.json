@@ -10434,6 +10434,391 @@
    "time": "22:00:00",
    "url": "https://ramovachicago.com/calendar",
    "type": "concert"
+  },
+  {
+   "venue": "Soldier Field",
+   "title": "Ditka Dash",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.soldierfield.com/events/detail/ditka-dash",
+   "type": "sports"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Open Mic Comedy",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.reggieslive.com/show/open-mic-comedy-248/",
+   "type": "concert"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-12",
+   "time": "10:30:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-12-2026/event/070064EDC1AD35BB",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:51:36.013Z",
+    "from": 87.05
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "Intonation Student Showcase",
+   "date": "2026-12-12",
+   "time": "10:30:00",
+   "url": "https://www.ticketweb.com/event/intonation-student-showcase-thalia-hall-tickets/14392024",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T16:40:43.844Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-12",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-12-2026/event/0700650CA78FE6BA",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:51:56.057Z",
+    "from": 65.46
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "The Winter's Tale",
+   "date": "2026-12-12",
+   "time": "13:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Elf in Concert",
+   "date": "2026-12-12",
+   "time": "13:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Chicago Theatre",
+   "title": "Straight No Chaser: Making Spirits Bright Tour",
+   "date": "2026-12-12",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/straight-no-chaser-making-spirits-bright-chicago-illinois-12-12-2026/event/070064ADE628BAB4",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:52:16.201Z",
+    "from": 84.4
+   }
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-12",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-12-2026/event/070064EDC1B735CF",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:52:36.284Z",
+    "from": 101.48
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Golden Hour Featuring Lizzi Trumbore",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6ad129d696c5ae0001f33dba",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Concord Music Hall",
+   "title": "Face To Face",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://concordmusichall.com/calendar/face-to-face/",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Neighborhood Holiday Party",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6af4c5307525ea0001795d9c",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Blackhawks vs. Utah Mammoth",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/chicago-blackhawks-vs-utah-mammoth-chicago-illinois-12-12-2026/event/040064F0907D78BA",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CHSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:52:56.332Z",
+    "from": 73.8
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Furama Restaurant",
+   "title": "Dim Sum & Drag: Aladdin Dinner (Saturday)",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "url": "https://dice.fm/event/6aa41ef14e81640001debed4",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Black Christmas II: Dxrkknght / Inva//id / The Children's Crusade / Magnetic Rose / DJ Philly Peroxide",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aea5d708723ec00019fd3b2",
+   "end": "23:45",
+   "type": "concert"
+  },
+  {
+   "venue": "Live Wire Lounge",
+   "title": "Scott H. Biram - The Dirty Old One Man Band",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ab43512697fd600012d03c1",
+   "end": "23:45",
+   "type": "concert"
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-12-2026/event/0700650CA789E6B7",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:53:16.567Z",
+    "from": 77.27
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Reggies",
+   "title": "2nd Annual Battle of the Bands Â Columbia College Edition",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/2nd-annual-battle-of-the-reggies-rock-club-tickets/14412654?REFERRAL_ID=tmfeed",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:15:58.443Z",
+    "from": 11.09
+   }
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Chicago Wolves V Rockford Icehogs",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-wolves-v-rockford-icehogs-rosemont-illinois-12-12-2026/event/040064EA9B1A8CC7",
+   "type": "sports"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Christmas Cabaret Thee Ricky Harris Way",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6ad27d463e67030001b36899",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "Love Actually Live in Concert",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/love-actually-live-in-concert-chicago-illinois-12-12-2026/event/070064D29FEC5401",
+   "type": "movie"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-12-2026/event/070064EDC1B235CB",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:54:17.111Z",
+    "from": 83.48
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Postcard from Vienna: Muti & Bronfman",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Matt Rogers: This Time It’s *Really* Christmas Tour",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/matt-rogers-this-time-its-really-christmas-tour-1600693",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Pinksqueeze",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-12-2026-pinksqueeze/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "NÆ",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/nae/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Rectal Hygienics / Drunks With Guns / Cadaver Dog / Problem Masturbator",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ac8109dfbd95d000174fbab",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Jimmy Pibbles & The Runny Dribbles (EP Release Show) // Mellow Honey // Jake Joiko // Cause and Control",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ac042bde1bbc20001ef0e37",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Sold Out!!! Mortal Fools Play A Christmas Carol Regifted",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ab894d254584d00013cee5b",
+   "end": "22:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "Isaiah Spencer",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "url": "https://dice.fm/event/6b078be36497b500013e2100",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "The Detroit Cobras",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://www.reggieslive.com/show/the-detroit-cobras/",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Shop",
+   "title": "Saturate with Arskgg x Verni Muba",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af36a232204900001342a4d",
+   "type": "concert"
+  },
+  {
+   "venue": "Metro",
+   "title": "Hot in Herre: 2000’s Dance Party",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://metrochicago.com/event/hot-in-herre-2000s-dance-party-3/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Garden Of: Girl In Red",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b05c6bfca3c0300011f44fe",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "Wenzday",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6afe532d1ffc530001c206a2",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "Jay Jackson",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b11f9a0bc7c930001734ba1",
+   "type": "concert"
+  },
+  {
+   "venue": "Hideaway",
+   "title": "Valentino Khan",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6adfaa785fe1a20001f531fb",
+   "type": "concert"
+  },
+  {
+   "venue": "Ramova Theatre",
+   "title": "Jkyl X Hyde - Duo",
+   "date": "2026-12-12",
+   "time": "22:00:00",
+   "url": "https://ramovachicago.com/calendar",
+   "type": "concert"
   }
  ]
 }
