@@ -10819,6 +10819,262 @@
    "time": "22:00:00",
    "url": "https://ramovachicago.com/calendar",
    "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Bears Game Watch Party!",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://www.reggieslive.com/show/bears-game-watch-party-5/",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "The Rock and Roll Playhouse plays Music of The Beatles for Kids",
+   "date": "2026-12-13",
+   "time": "11:30:00",
+   "url": "https://www.ticketweb.com/event/the-rock-and-roll-playhouse-thalia-hall-tickets/14409434",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:11.265Z",
+    "from": 20.03
+   }
+  },
+  {
+   "venue": "CIBC Theatre",
+   "title": "Blue Man Group - A New Holiday Surprise",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/blue-man-group-a-new-holiday-chicago-illinois-12-13-2026/event/0700650CA79BE6C3",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:10:35.295Z",
+    "from": 109.71
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-13-2026/event/070064EDC1C135E6",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:10:55.389Z",
+    "from": 101.48
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "DJ Pluto",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://dice.fm/event/6af4e0495aa74e0001c80dea",
+   "end": "17:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "The Closing Reception of Garden Apartment by Rudi Szilvásy",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://dice.fm/event/6a889931138c5600019fa579",
+   "end": "18:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "The Closing Reception of Recalibration by Aron Gent",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://dice.fm/event/6a889daec398370001d70855",
+   "end": "18:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "The Closing Reception of Egg Tooth by Araceli Zuniga",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://dice.fm/event/6a889cf12f70390001016ff5",
+   "end": "18:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "The Closing Reception of If I Were You (And I Wish I Was) by Alec Basse",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://dice.fm/event/6a889bc340dab90001f8cb20",
+   "end": "18:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "The Closing Reception of Christina’s Sentencing by Sam Dybeck",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://dice.fm/event/6a889a7b2f70390001a77bb6",
+   "end": "18:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "The Closing Reception of LOOMSTATE by The Weaving Mill",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://dice.fm/event/6a889a06185f1b000140eaca",
+   "end": "18:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Elf in Concert w/ Chicago Symphony Orchestra",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Chicago Wolves V Milwaukee Admirals",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/chicago-wolves-v-milwaukee-admirals-rosemont-illinois-12-13-2026/event/040064EA9B208CD4",
+   "type": "sports"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Wayang: Javanese Shadow Puppet Play and Music",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6ac6d4e23ee58100015c2ee4",
+   "end": "20:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Bulls vs. Houston Rockets",
+   "date": "2026-12-13",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bulls-vs-houston-rockets-chicago-illinois-12-13-2026/event/0400650EE8B42C53",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:11:35.712Z",
+    "from": 42.3
+   }
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Through N Through / Hostages / Court Order / Baldilocks / On Dirt",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6abd39e48472ed000101f6bb",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Charlie Brown Christmas: The Kevin Fort Trio",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6a359aaa4ca5dc0001c3b1b0",
+   "end": "19:15",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Punk Rock Christmas",
+   "date": "2026-12-13",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/punk-rock-christmas-chicago-illinois-12-13-2026/event/0400655A1964C8D5",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-01T18:27:45.531Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-28T00:22:18.001Z",
+    "from": 37.25
+   }
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-13",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-13-2026/event/070064EDC1BC35E0",
+   "type": "arts"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Sugarman Band Super Stars feat. Kay Reed and Rene Mc Carrell",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/sugarman-band-super-stars-feat-kay-reed-and-rene-mc-carrell/",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Malt Adult #35",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6af8af26cf06d60001fcfa71",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Lakeshore Rush Presents: String Quartet Summit",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6abec26838829500010c441e",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Rosemont Theatre",
+   "title": "Marisela: Eterna Tour USA 2026",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/marisela-eterna-tour-usa-2026-rosemont-illinois-12-13-2026/event/04006537AA44A408",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Architects of Beauty",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/architects-of-beauty/",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Stay Mad EP Release Show",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aab106b4ecd190001422ecd",
+   "end": "23:00",
+   "type": "concert"
   }
  ]
 }
