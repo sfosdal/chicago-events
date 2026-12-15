@@ -11075,6 +11075,54 @@
    "url": "https://dice.fm/event/6aab106b4ecd190001422ecd",
    "end": "23:00",
    "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Raging Opossum Holiday Arts Market & Reading",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6b11e25d95448400016ce403",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Zack’s Open Mic",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/zacks-open-mic-43/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Let's Sing: Jingle Bell Jukebox",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6af4b3105bb0f10001f19b82",
+   "end": "20:10",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Bulls vs. Miami Heat",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bulls-vs-miami-heat-chicago-illinois-12-14-2026/event/0400650EE8B92C64",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:31:24.410Z",
+    "from": 24.55
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "Monday Night Bingo!",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/monday-night-bingo-39/",
+   "type": "concert"
   }
  ]
 }
