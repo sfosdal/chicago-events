@@ -11226,6 +11226,156 @@
    "url": "https://dice.fm/event/6b078c60d8a340000144a842",
    "end": "23:30",
    "type": "concert"
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Chicago Wolves V Milwaukee Admirals",
+   "date": "2026-12-16",
+   "time": "11:00:00",
+   "url": "https://www.ticketmaster.com/chicago-wolves-v-milwaukee-admirals-rosemont-illinois-12-16-2026/event/040064EA9B268CE9",
+   "type": "sports"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-16",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-16-2026/event/070064EDC1CD3613",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-16",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Golden Hour Featuring Tropical DJ",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6ab467b979b67500011e346b",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Dino Gala / No Info / Ava Brennan / Friendly Faces",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6ab16efbb1ff3b0001a9d244",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Salsa on a School Night",
+   "date": "2026-12-16",
+   "time": "18:30",
+   "url": "https://dice.fm/event/6ad0349ad30e090001e41e26",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Bulls vs. Utah Jazz",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bulls-vs-utah-jazz-chicago-illinois-12-16-2026/event/0400650EE8BE2C7A",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:18:07.783Z",
+    "from": 24.55
+   }
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-16-2026/event/070064EDC1C8360D",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:18:27.918Z",
+    "from": 71.55
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bottom Lounge",
+   "title": "Michael Smoak - The Purpose Progression: Understanding Your “Why”",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/michael-smoak-the-bottom-lounge-tickets/14971393",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:00.068Z",
+    "from": 39.6
+   }
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Choir! Choir! Choir!",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.jamusa.com/events/detail/choir-choir-choir-1437356",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Noble Bautista",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.reggieslive.com/show/noble-bautista/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Schubert Piano Trios",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6aeb4bacbbea6d000133098d",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Alèc Trio",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6af4ddd4a2483d0001cf5f1b",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Emma Ruth Rundle",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-16-2026-emma-ruth-rundle/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Chordboy // Pwincess // Poor Thing",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6afc073d717c03000151c8f8",
+   "type": "concert"
   }
  ]
 }
