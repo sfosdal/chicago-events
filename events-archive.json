@@ -11376,6 +11376,178 @@
    "time": "20:00",
    "url": "https://dice.fm/event/6afc073d717c03000151c8f8",
    "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Golden Hour Featuring An Evening of Jazz with Brian Citro",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6aeba5776e90670001251f87",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Oyemehaus Holiday Jam",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6b0e1d0848bf30000120a6bf",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Judson & Moore Distillery",
+   "title": "Robert Simonson's Bourbon & Rye Cocktails",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6aefbbed806641000191ada5",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Chicago Comedy Club",
+   "date": "2026-12-17",
+   "time": "18:30",
+   "url": "https://www.ticketmaster.com/chicago-comedy-club-chicago-illinois-12-17-2026/event/04006519D39F13D2",
+   "type": "concert",
+   "tickets": {
+    "box": 25,
+    "resale": 0,
+    "checked": "2026-12-15T07:25:29.867Z",
+    "from": 12.95
+   }
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Violent Night: Rose of Demise / Guttural / Through N Through / Suncrusher / A Willing End",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b0f217b2f31cd00013a6d25",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "Midnight Coffee",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b0fa5e56f4bc000015cc963",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-17-2026/event/070064EDC1D23615",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Singing Christmas in Chicago with Jackson Jay Kidder and Lucy Smith",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6ac96e2886507f0001831889",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Handel???s Messiah",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "Choir! Choir! Choir!",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "http://www.victheatre.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Midwest Blender Company",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-17-2026-midwest-blender-company/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "The Motions",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/the-motions/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Emma Taylor Duo Holiday Show",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae8cfea814cb70001eb12cd",
+   "end": "21:15",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Mawss! // Inside Out // 2976",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6afa1235cf06d60001bec7a4",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "D Jean Baptiste: winter.",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af8f78bf8e08500016102a4",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "*Sold Out* Dogs In A Pile presented by Thalia Hall and Deep Cut - Two Day Pass",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/sold-out-dogs-in-a-thalia-hall-tickets/14320504",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:13.640Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "“Jim Ryan’s Classic Albums Night”",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "url": "https://www.reggieslive.com/show/jim-ryans-classic-albums-night-83/",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "LAVENDER: Queer Dance Social",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6add19c679b93500010a0188",
+   "type": "concert"
   }
  ]
 }
