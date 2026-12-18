@@ -164,7 +164,7 @@
       cssVar: '--v-pavilion',
       color: '#9f86ea',
       url: 'https://www.pavilionnortherlyisland.com/events',
-      tm: { id: 'KovZpZAEA7IA', match: 'huntington bank pavilion', fallbackUrl: 'https://www.pavilionnortherlyisland.com/events' },
+      tm: { id: 'KovZpZAEA7IA', match: 'pavilion', fallbackUrl: 'https://www.pavilionnortherlyisland.com/events' },
       feed: { kind: 'cards', chrome: true, secondary: true, url: 'https://www.pavilionnortherlyisland.com/events/', // the pavilion's own list (next season's cards: month and day, no year, no clock), secondary behind Ticketmaster (2026-10-27)
         item: /<div class="card" data-aos/, title: /(?=[\s\S]*?<a href="([^"]+)" class="btn btn-outline")(?=[\s\S]*?<h5 class="title">([^<]*)<)/, when: /<p class="month">([^<]*)<\/p>\s*<p class="day">([^<]*)</ },
       alias: /huntington bank pavilion|northerly island/i,
