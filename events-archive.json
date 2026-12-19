@@ -11548,6 +11548,316 @@
    "time": "21:00",
    "url": "https://dice.fm/event/6add19c679b93500010a0188",
    "type": "concert"
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "UIC Flames Men's Basketball v Charlotte",
+   "date": "2026-12-18",
+   "time": "11:00:00",
+   "url": "https://www.ticketmaster.com/uic-flames-mens-basketball-v-charlotte-chicago-illinois-12-18-2026/event/04006545B82C9FC3",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:35:36.656Z",
+    "from": 10.15
+   }
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Golden Hour featuring Sol Ley & St. Sinclaire",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6af76b12e035120001e4c0fc",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Into It. Over It.",
+   "date": "2026-12-18",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/into-it-over-it-chicago-illinois-12-18-2026/event/04006504264354EF",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:35:56.793Z",
+    "from": 32.75
+   }
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Devon Kay & The Solutions \"World's Greatest Album\" Release Show w/ Sorry Sweetheart / Tiny Stills / Summerbruise / Junebug",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6ac5434f98d7460001ec42b0",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "Bluey's Big Play (Chicago)",
+   "date": "2026-12-18",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/blueys-big-play-chicago-chicago-illinois-12-18-2026/event/0700645BE83EADED",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T02:40:02.146Z",
+    "from": 47.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "Herstory “hello baby benefit show”",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/herstory-hello-baby-benefit-show/",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Milou Moon 'Time' Single Launch",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6adfc6a2b2d69f0001393ac7",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-18-2026/event/070064EDC1D73619",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "Svdden Death",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/svdden-death-chicago-illinois-12-18-2026/event/04006503CF01C8E6",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:36:57.313Z",
+    "from": 50.15
+   }
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Lost In Translation: Live The Release Show",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6aee2df46d330600013efa6a",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Merry, Merry Chicago!",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "Dogs In A Pile presented by Thalia Hall and Deep Cut",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/dogs-in-a-pile-presented-thalia-hall-tickets/14320454",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:32.031Z",
+    "from": 41
+   }
+  },
+  {
+   "venue": "Park West",
+   "title": "DJ Meredith Marks",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/dj-meredith-marks-1610957",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "House of Burlesque - hosted by Hot Tawdry",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.ticketmaster.com/house-of-burlesque-hosted-by-hot-chicago-illinois-12-18-2026/event/0400655C2E423D51",
+   "type": "concert",
+   "tickets": {
+    "box": 23,
+    "resale": 0,
+    "checked": "2026-12-16T00:28:04.111Z",
+    "from": 14.99
+   }
+  },
+  {
+   "venue": "Color Club",
+   "title": "You Set Me Up!",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af38f78f16e8f0001c8bb01",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Video Game Jam",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aeb9afb206bf30001d28add",
+   "end": "22:50",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Pudding // Future Nest // Celebrity Dui // Rose Hip",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6afac1ac4b81730001d726c4",
+   "type": "concert"
+  },
+  {
+   "venue": "Judson & Moore Distillery",
+   "title": "Big Sadie Country Christmas",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b060c4bf119570001dfdff1",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Free Blues Friday featuring Fernando Jones & His Band w/ The Knott US Band",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ac69399b3f47e0001d102b2",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Aragon Ballroom",
+   "title": "Meek Mill: Dream Chasers Nights",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/meek-mill-dream-chasers-nights-chicago-illinois-12-18-2026/event/0400654F0E9BE139",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-25T18:19:23.076Z",
+   "tickets": {
+    "box": 1216,
+    "resale": 0,
+    "checked": "2026-11-20T21:42:06.568Z",
+    "from": 59.5
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "Delvon Lamarr Organ Trio, David Zollo & the Body Electric",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/delvon-lamarr-organ-trio-david-reggies-rock-club-tickets/14288574?REFERRAL_ID=tmfeed",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:12.102Z",
+    "from": 33.7
+   }
+  },
+  {
+   "venue": "Vic Theatre",
+   "title": "The Renaissance Orchestra",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "url": "https://www.jamusa.com/events/detail/the-renaissance-orchestra-1693122",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Green Room Rockers",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "url": "https://www.reggieslive.com/show/green-room-rockers-5/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "Guitar For Guaraldi: A Charlie Brown Christmas",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "url": "https://dice.fm/event/6b00a053e94b7700015049f7",
+   "end": "23:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Blood Orchid / Panic Priest / clubdrugs / Slim Neck",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ac6723fb3f47e0001ec0785",
+   "end": "23:45",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "La Armada w/ Sarin, Wretched Blessing, Maximum Wage",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ac3f13aac2cc200019e9af4",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Boiler Room (18 and Over with Valid Government ID)",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "Hans Glader",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6a8c97463df8730001cca909",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "BOSTON 168",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b10890fe1e50a00015ee417",
+   "type": "concert"
+  },
+  {
+   "venue": "Hideaway",
+   "title": "Jerzy",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b03cda2e94b7700012e0391",
+   "type": "concert"
   }
  ]
 }
