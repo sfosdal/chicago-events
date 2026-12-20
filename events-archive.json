@@ -11858,6 +11858,385 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6b03cda2e94b7700012e0391",
    "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Open Mic Comedy",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.reggieslive.com/show/open-mic-comedy-249/",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "PBR Two-day Package: Ticket Incl Access To All Days (12/19 & 12/20/26)",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.ticketmaster.com/pbr-twoday-package-ticket-incl-access-chicago-illinois-12-19-2026/event/0400650787365A9B",
+   "type": "sports"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-19",
+   "time": "10:30:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-19-2026/event/070064EDC1DD3626",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:24:20.573Z",
+    "from": 101.36
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "Bluey's Big Play (Chicago)",
+   "date": "2026-12-19",
+   "time": "11:00:00",
+   "url": "https://www.ticketmaster.com/blueys-big-play-chicago-chicago-illinois-12-19-2026/event/0700645BE845ADF1",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:24:40.623Z",
+    "from": 47.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Color Club",
+   "title": "The Big Balloon Holiday Show",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "url": "https://dice.fm/event/6af777284b81730001ea70e5",
+   "end": "13:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Merry, Merry Chicago!",
+   "date": "2026-12-19",
+   "time": "13:00:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "Bluey's Big Play (Chicago)",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/blueys-big-play-chicago-chicago-illinois-12-19-2026/event/0700645BE850AE01",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:25:00.862Z",
+    "from": 47.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-19",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-19-2026/event/070064EDC1E63637",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:25:20.952Z",
+    "from": 101.36
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Color Club",
+   "title": "fuses: for a winter (Film Screening)",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6afb5648e6663a0001ce2428",
+   "end": "19:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Golden Hour Featuring Luciano Antonio",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6aebbbac206bf30001189588",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "Bluey's Big Play (Chicago)",
+   "date": "2026-12-19",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/blueys-big-play-chicago-chicago-illinois-12-19-2026/event/0700645BE84BADF5",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T23:47:17.281Z",
+    "from": 48
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "Bears Game Watch Party!",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://www.reggieslive.com/show/bears-game-watch-party-6/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Bugsy / Pictoria Vark / Almost There But Not Really / Mourning Star",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6abaceec1465b700012577a3",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "PBR: Unleash the Beast",
+   "date": "2026-12-19",
+   "time": "18:45:00",
+   "url": "https://www.ticketmaster.com/pbr-unleash-the-beast-chicago-illinois-12-19-2026/event/040064FC3C21ED83",
+   "type": "sports"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Ashe Brothers",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/ashe-brothers/",
+   "type": "concert"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Bruce in the USA",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/bruce-in-the-usa-chicago-illinois-12-19-2026/event/0400652FDE372471",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:26:21.535Z",
+    "from": 32.05
+   }
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Exploring Skyrim",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6ab6da8a178fe3000197eb0d",
+   "end": "21:20",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "A Little Naughty, A Little Nice — A Holiday Celebration with Irene Michaels",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6ae39c05aecd2c000199e1b0",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-19-2026/event/070064EDC1E2362F",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T01:03:18.732Z",
+    "from": 83.48
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Handel???s Messiah",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "93XRT Winter Jam Presents - Ratboys w/ special guests Friko and Florry",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/93xrt-winter-jam-presents-ratboys-w-chicago-illinois-12-19-2026/event/040064F1E76E55A2",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:31:52.514Z",
+    "from": 49.1
+   }
+  },
+  {
+   "venue": "Bottom Lounge",
+   "title": "Mustard Plug's Annual Ska-liday Show - 17+",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://bottomlounge.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "The Handsome Devilz Holiday Tribute Show: a Tribute To the Cure, the S",
+   "date": "2026-12-19",
+   "time": "19:45:00",
+   "url": "https://www.ticketweb.com/event/the-handsome-devilz-holiday-tribute-reggies-rock-club-tickets/14363094?REFERRAL_ID=tmfeed",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:23.354Z",
+    "from": 27.29
+   }
+  },
+  {
+   "venue": "Park West",
+   "title": "Brendan Bayliss and a few of his friends",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/brendan-bayliss-and-a-few-of-his-friends-1670883",
+   "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Wrestle League",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-19-2026-wrestle-league/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Jánne Moreno // Sangram // Abstract Realist",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ad41f363e67030001a3de58",
+   "type": "concert"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "CENIC Global Presents: A December to Remember",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6afcd0a190e6f60001f4dd48",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "Pivot Gang x Saba - John Walt Day + 10 years of Bucket List Celebration",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/pivot-gang-x-saba-thalia-hall-tickets/14386214",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:28.793Z",
+    "from": 46.39
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "After Forever",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://www.reggieslive.com/show/after-forever-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Tokyo Disco",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b104f1db8b3710001f833ef",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "‘The Lot Justice Holiday Jam’",
+   "date": "2026-12-19",
+   "time": "21:30",
+   "url": "https://www.reggieslive.com/show/the-lot-justice-holiday-jam/",
+   "type": "concert"
+  },
+  {
+   "venue": "Metro",
+   "title": "Nocturna: Winter Ball",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://metrochicago.com/event/nocturna-winter-ball-2/metro-chicago/chicago-illinois/",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Shop",
+   "title": "VIPERACTIVE",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ae36d9d86f6dc00017eb786",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "George Smeddles",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af4ad7b5bb0f1000130a16f",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "CLEOPARD2000 + 2HOT2PLAY",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b108bd3ea1449000104df7d",
+   "type": "concert"
+  },
+  {
+   "venue": "Hideaway",
+   "title": "Apollo Xo",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b03ce6cbafb900001eca3ac",
+   "type": "concert"
   }
  ]
 }
