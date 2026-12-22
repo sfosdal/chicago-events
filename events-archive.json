@@ -12415,6 +12415,47 @@
    "url": "https://dice.fm/event/6add0dfbf3cb3500012ce34f",
    "end": "23:00",
    "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Zack’s Open Mic",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/zacks-open-mic-44/",
+   "type": "concert"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Charlie Brown Christmas: The Kevin Fort Trio",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6a359b18c3b661000151e0e7",
+   "end": "20:15",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Merry, Merry Chicago!",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Monday Night Bingo!",
+   "date": "2026-12-21",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/monday-night-bingo-40/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Jabari Zakee // Kacie Brown & The Vision // Dawn Ali // Sonny Hew",
+   "date": "2026-12-21",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ad81caf876a060001a51be1",
+   "type": "concert"
   }
  ]
 }
